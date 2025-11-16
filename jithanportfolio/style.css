@@ -1,0 +1,117 @@
+/*
+Theme Name: JithanPortfolio
+Theme URI: https://example.com/jithanportfolio
+Author: Jules
+Author URI: https://example.com
+Description: A custom portfolio theme for Jithan.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Tags: portfolio, custom-background, featured-images
+Text Domain: jithanportfolio
+*/
+
+/*--------------------------------------------------------------
+>>> TABLE OF CONTENTS:
+----------------------------------------------------------------
+# Generic
+# Header
+# Content
+# Footer
+--------------------------------------------------------------*/
+
+/*--------------------------------------------------------------
+# Generic
+--------------------------------------------------------------*/
+body {
+    font-family: sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+a {
+    color: #0073aa;
+}
+
+a:hover {
+    color: #00a0d2;
+}
+
+/*--------------------------------------------------------------
+# Header
+--------------------------------------------------------------*/
+.site-header {
+    background-color: #f1f1f1;
+    padding: 20px;
+}
+
+.site-title {
+    margin: 0;
+    font-size: 24px;
+}
+
+.main-navigation {
+    margin-top: 20px;
+}
+
+.main-navigation ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.main-navigation li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+/*--------------------------------------------------------------
+# Content
+--------------------------------------------------------------*/
+.site-content {
+    padding: 20px 0;
+}
+
+.hentry {
+    margin-bottom: 40px;
+}
+
+.entry-title {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.entry-content {
+    line-height: 1.6;
+}
+
+/*--------------------------------------------------------------
+# Footer
+--------------------------------------------------------------*/
+.site-footer {
+    background-color: #f1f1f1;
+    padding: 20px;
+    text-align: center;
+}
+
+/*--------------------------------------------------------------
+# Portfolio Grid
+--------------------------------------------------------------*/
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.portfolio-grid .post-thumbnail img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
